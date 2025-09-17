@@ -1,0 +1,14 @@
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\bin\Debug\net9.0\CsBase.exe
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\bin\Debug\net9.0\CsBase.deps.json
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\bin\Debug\net9.0\CsBase.runtimeconfig.json
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\bin\Debug\net9.0\CsBase.dll
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\bin\Debug\net9.0\CsBase.pdb
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\obj\Debug\net9.0\CsBase.GeneratedMSBuildEditorConfig.editorconfig
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\obj\Debug\net9.0\CsBase.AssemblyInfoInputs.cache
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\obj\Debug\net9.0\CsBase.AssemblyInfo.cs
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\obj\Debug\net9.0\CsBase.csproj.CoreCompileInputs.cache
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\obj\Debug\net9.0\CsBase.dll
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\obj\Debug\net9.0\refint\CsBase.dll
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\obj\Debug\net9.0\CsBase.pdb
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\obj\Debug\net9.0\CsBase.genruntimeconfig.cache
+D:\CURSOS DEVTALLES\.NET\DotNet\CsBase\obj\Debug\net9.0\ref\CsBase.dll
